@@ -7,7 +7,7 @@
   &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#give-it-a-try">Try it</a> &nbsp;·&nbsp; <a href="./skills/tabloop/SKILL.md">Read the skill</a>
 </p>
 
-Ever notice how the gray text in the Codex input box is sometimes more useful than the actual reply?
+Ever notice how the sentence Codex suggests before you hit Enter is sometimes more useful than the answer you get after?
 
 Sometimes I just keep hitting Tab until I’ve answered my own question.
 
@@ -58,11 +58,11 @@ Type `$tabloop` followed by whatever’s on your mind. Hit <kbd>Enter</kbd>.
 
 Now look down at the input box.
 
-If the gray text says what you were about to say, hit <kbd>Tab</kbd>. If it goes off the rails halfway through, delete that bit and finish the thought yourself. Hit <kbd>Enter</kbd> whenever you feel like it.
+If Codex guesses what you were about to say, hit <kbd>Tab</kbd> to accept the suggestion. If it goes off the rails halfway through, delete that bit and finish the thought yourself. Hit <kbd>Enter</kbd> whenever you feel like it.
 
 You only need to type `$tabloop` once per chat.
 
-Oh, and if you’ve been staring at an empty box for a while, try typing a few words. The suggestions come from Codex. I have no say in when they show up.
+Oh, and if you’ve been staring at an empty box for a while, try typing a few words. Codex makes those predictions on its own. Tabloop has no say in when they show up.
 
 > [!TIP]
 > Want an actual answer? Just say “Okay, your turn. What did I miss?” To stop, say “Let’s turn off Tabloop.”
@@ -96,31 +96,3 @@ But if you keep bouncing between Breakfast and Drinks and getting nowhere, it mi
 > **Codex**　……
 
 It was listening. It remembers what you were trying to figure out before you got sidetracked.
-
----
-
-## How I wrote this README
-
-I made up the coffee thing. This part actually happened. I’ve translated the chat from Chinese.
-
-> **Me**　$tabloop I need a readme for this skill. I want people to actually read it and I don’t want it to sound like AI wrote it
->
-> **Codex**　……
->
-> **Me**　I want to open with “Ever notice how the gray text in the Codex input box is sometimes more useful than the actual reply?”
->
-> **Codex**　……
->
-> **Me**　Then “Sometimes I just keep hitting Tab until I’ve answered my own question.”
->
-> **Codex**　……
-
-I kept going “and then…” and “and then…” until I had all eight lines.
-
-Then I sent one last message.
-
-> **Me**　Okay, put those lines together exactly as I wrote them, add instructions for installing and using the skill, and save it as README.md.
-
-And Codex wrote me an essay.
-
-**This time I asked for one.**

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 144" width="840" height="144" role="img" aria-labelledby="title">
+  <title id="title">Tabloop — a Codex skill</title>
+  <style>
+    .key { animation: tap 4s infinite }
+    .reply { animation: show 4s infinite }
+    @keyframes tap { 0%, 21%, 29%, 100% { transform: translateY(0) } 24%, 26% { transform: translateY(5px) } }
+    @keyframes show { 0%, 24%, 98%, 100% { opacity: .5 } 31%, 78% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { .key, .reply { animation: none } }
+  </style>
+  <rect width="840" height="144" rx="22" fill="#141517"/>
+  <path d="M92 72 C106 54 111 51 119 51 A21 21 0 1 1 119 93 C101 93 83 51 65 51 A21 21 0 1 0 65 93 C73 93 78 90 92 72Z" fill="none" stroke="#8be4cc" stroke-width="7"/>
+  <g fill="none" stroke="#f5f6f7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" transform="translate(167 48)">
+    <path d="M0 0h32 M16 0v44 M62 14v30 M62 29a14 15 0 1 1-28 0a14 15 0 1 1 28 0 M76 -2v46 M76 29a14 15 0 1 1 28 0a14 15 0 1 1-28 0 M116 -2v46"/>
+    <ellipse cx="142" cy="29" rx="14" ry="15"/>
+    <ellipse cx="180" cy="29" rx="14" ry="15"/>
+    <path d="M205 14v44 M205 29a14 15 0 1 1 28 0a14 15 0 1 1-28 0"/>
+  </g>
+  <path d="M449 48v48" stroke="#393b40" stroke-width="1.5"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="bold" letter-spacing="2.1" fill="#babcc5">
+    <text x="485" y="67">CODEX</text>
+    <text x="485" y="91">SKILL</text>
+  </g>
+  <g fill="#8be4cc" class="reply">
+    <circle cx="598" cy="72" r="2.5"/><circle cx="610" cy="72" r="2.5"/><circle cx="622" cy="72" r="2.5"/>
+    <circle cx="634" cy="72" r="2.5"/><circle cx="646" cy="72" r="2.5"/><circle cx="658" cy="72" r="2.5"/>
+  </g>
+  <rect x="700" y="53" width="96" height="48" rx="12" fill="#499a88"/>
+  <g class="key">
+    <rect x="700" y="46" width="96" height="48" rx="12" fill="#8be4cc"/>
+    <text x="715" y="77" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="21" fill="#141517">Tab</text>
+    <path d="M761 70h15m-6-6 6 6-6 6m11-13v14" fill="none" stroke="#141517" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+  </g>
+</svg>

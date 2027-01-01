@@ -1,0 +1,4 @@
+interface:
+  display_name: "自問自答"
+  short_description: "預設只回「……」，記住思路的分岔點，真的原地打轉時才提醒一句"
+  default_prompt: "$tabloop"

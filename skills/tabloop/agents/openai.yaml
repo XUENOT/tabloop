@@ -1,4 +1,4 @@
 interface:
-  display_name: "自問自答"
-  short_description: "預設只回「……」，記住思路的分岔點，真的原地打轉時才提醒一句"
+  display_name: "Tabloop"
+  short_description: "Replies only \"……\" while you think with Tab predictions, chiming in once if you start going in circles"
   default_prompt: "$tabloop"

@@ -1,98 +1,98 @@
 <p align="center">
-  <img src="./assets/tabloop.svg" alt="Tabloop 自問自答 · Codex skill" width="840">
+  <img src="./assets/tabloop.svg" alt="Tabloop · Codex skill" width="840">
 </p>
 
 <p align="center">
-  <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="./README.en.md">English</a>
-  &nbsp; · &nbsp; <a href="#安裝">安裝</a> &nbsp;·&nbsp; <a href="#怎麼玩">怎麼玩</a> &nbsp;·&nbsp; <a href="./skills/tabloop/SKILL.md">看原始指令</a>
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-TW.md">繁體中文</a>
+  &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#give-it-a-try">Try it</a> &nbsp;·&nbsp; <a href="./skills/tabloop/SKILL.md">Read the skill</a>
 </p>
 
-你有沒有發現，Codex 在輸入框裡幫你預測的下一句，有時候比它的回答還有用？
+Ever notice how the sentence Codex suggests before you hit Enter is sometimes more useful than the answer you get after?
 
-有時候我只是一路按 Tab，按著按著就把自己的問題想通了。
+Sometimes I just keep hitting Tab until I’ve answered my own question.
 
-唯一的問題是，每次我按下 Enter，Codex 就開始長篇大論，把我的思路打斷了。
+Only problem is, every time I hit Enter, Codex writes me an essay and I lose my train of thought.
 
-所以我做了這個 skill，讓 Codex 閉嘴。
+So I made a skill to get Codex to shut up.
 
-好啦，也沒有完全閉嘴。它會回你『……』。
+Okay, it still says “……”.
 
-只有在你開始鬼打牆的時候，它才會忍不住插一句嘴。
+If I keep going in circles, it’ll eventually get a word in.
 
-插完嘴，它就又閉嘴了。
+Then it shuts up again.
 
-對了，這篇 README 就是我這樣一路按 Tab 寫出來的。
+By the way, I wrote the original Chinese version of this README by hitting Tab.
 
-![Tabloop 操作示意：我在想這個 GIF 要用什麼範例。按了兩次 Tab，欸，等一下，這不就是了嗎？](./assets/tabloop.gif)
+![Tabloop demo. I ask what example to use for this GIF, hit Tab twice, and realize I’ve just made the example.](./assets/tabloop.en.gif)
 
 ---
 
-## 安裝
+## Install
 
-把這行貼進 Codex，按 <kbd>Enter</kbd>。
+Paste this into a Codex chat.
 
 ```text
 $skill-installer https://github.com/XUENOT/tabloop/tree/main/skills/tabloop
 ```
 
-對，先請它幫忙裝一個讓它閉嘴的 skill。
+Yes, you’re asking Codex to install the thing that’ll get it to shut up.
 
 <details>
-<summary>想自己裝？展開看 ZIP 下載和安裝步驟</summary>
+<summary>Prefer to install it by hand?</summary>
 
-下載 [tabloop.zip](https://github.com/XUENOT/tabloop/raw/refs/heads/main/tabloop.zip)，解壓縮後把整個 `tabloop` 資料夾放到 `~/.agents/skills/`。Windows 可以把 `%USERPROFILE%\.agents\skills` 貼到檔案總管的網址列。
+Download [tabloop.zip](https://github.com/XUENOT/tabloop/raw/refs/heads/main/tabloop.zip) and unzip it. Move the whole `tabloop` folder into `~/.agents/skills/`. On Windows, paste `%USERPROFILE%\.agents\skills` into the File Explorer address bar.
 
-缺哪個資料夾就先建一個。最後確認檔案在 `~/.agents/skills/tabloop/SKILL.md` 就好。
+Create any missing folders. You should end up with `~/.agents/skills/tabloop/SKILL.md`.
 
 </details>
 
-裝完找不到 `$tabloop` 的話，重開 Codex 試試看。
+If `$tabloop` doesn’t show up, restart Codex.
 
-## 怎麼玩
+## Give it a try
 
-在 Codex 裡打 `$tabloop`，後面接你正在想的事，按 <kbd>Enter</kbd>。
+Type `$tabloop` followed by whatever’s on your mind. Hit <kbd>Enter</kbd>.
 
-> **我**　$tabloop 我想做一個記帳 App，但我自己記帳從來沒撐過一個禮拜。
+> **Me**　$tabloop I want to build an expense tracker. I’ve never stuck with one for more than a week.
 >
 > **Codex**　……
 
-好，現在看一下輸入框。
+Now look down at the input box.
 
-Codex 要是猜中了你下一句想說什麼，就按 <kbd>Tab</kbd> 把那句接上去。講到一半開始亂扯，就把那段刪掉，自己接著打。想送出去就按 <kbd>Enter</kbd>。
+If Codex guesses what you were about to say, hit <kbd>Tab</kbd> to accept the suggestion. If it goes off the rails halfway through, delete that bit and finish the thought yourself. Hit <kbd>Enter</kbd> whenever you feel like it.
 
-同一串對話裡，`$tabloop` 打一次就好。
+You only need to type `$tabloop` once per chat. It works in whatever language you write in.
 
-啊，如果你盯著輸入框看了半天，什麼都沒有，那就先自己打幾個字。預測下一句是 Codex 本來就有的功能。它什麼時候想猜，Tabloop 也管不著。
+Oh, and if you’ve been staring at an empty box for a while, try typing a few words. Codex makes those predictions on its own (in Codex clients that support inline prompt suggestions). Tabloop has no say in when they show up.
 
 > [!TIP]
-> 想聽它講話了？直接說「好，換你講，我漏了什麼？」想結束就說「先停一下，關掉自問自答。」
+> Want an actual answer? Just say “Okay, your turn. What did I miss?” To stop, say “Let’s turn off Tabloop.”
 
-## 所以它真的只會回「……」？
+## So all it says is “……”?
 
-假設你剛剛一路聊下去，終於想到自己為什麼每次記帳都撐不過一個禮拜。
+Say you’ve finally figured out why you always quit after a week.
 
-> **我**　每次買個東西都要在那邊選分類，久了就懶得記了。
+> **Me**　Every time I buy something, I have to pick a category. I get sick of it and stop logging stuff.
 >
 > **Codex**　……
 
-結果聊著聊著，你開始幫自己的記帳 App 設計分類。
+Ten minutes later, you’re designing the categories for your expense tracker.
 
-> **我**　早餐店買的咖啡算早餐還是飲料？
+> **Me**　If I grab a coffee on the way to work, does that go under Breakfast or Drinks?
 >
 > **Codex**　……
 >
-> **我**　跟蛋餅一起買就算早餐，單買就算飲料？
+> **Me**　Maybe it’s Breakfast if I get an egg crepe with it, and Drinks if I just get the coffee?
 >
 > **Codex**　……
 
-你要是繼續研究蛋餅，它會讓你研究。
+You can spend the next twenty minutes on egg crepes if you like. Codex will let you.
 
-但如果你繞了老半天，還在早餐跟飲料之間選不出來，它可能就會插一句。
+But if you keep bouncing between Breakfast and Drinks and getting nowhere, it might chime in.
 
-> **Codex**　你剛剛說嫌選分類麻煩，那這杯咖啡一定要分類嗎？
+> **Codex**　If picking a category is what made you quit, does the coffee need one?
 >
-> **我**　啊對齁。
+> **Me**　Oh. Right.
 >
 > **Codex**　……
 
-它有在聽。你岔出去之前在煩惱什麼，它還記得。
+It was listening. It remembers what you were trying to figure out before you got sidetracked.
